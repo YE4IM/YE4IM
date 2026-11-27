@@ -12,12 +12,4 @@
 
 <p align="center">
   <a href="https://opc.fish">opc.fish</a>
-  ·
-  <a href="https://blog.opc.fish">blog</a>
-  ·
-  <a href="https://github.com/YE4IM/Skills">Skills</a>
-  ·
-  <a href="https://github.com/YE4IM/magpie-ducoro">magpie-ducoro</a>
-  ·
-  <a href="https://github.com/YE4IM/chrome-new-tab-page">chrome-new-tab-page</a>
 </p>
